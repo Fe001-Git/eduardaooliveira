@@ -49,7 +49,7 @@ h2{font-size:clamp(34px,7vw,52px);margin-bottom:26px}
 .pr{font:400 26px "Bodoni Moda","Bodoni 72","Didot",Georgia,serif;color:var(--wine);white-space:nowrap}
 .plan{margin-top:40px;background:var(--wine);color:var(--on);padding:34px 28px}
 .plan h3{font-size:32px;margin-bottom:6px}.plan .pr{color:var(--on);font-size:46px}.plan p{margin:10px 0 0;opacity:.9}
-.contact{text-align:center}.contact p{color:var(--mute);margin:0 auto 30px;max-width:40ch}.contact .btns{justify-content:center}
+.contact{text-align:center}.contact .eyebrow{margin:0 auto 16px;font-size:11px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}.contact p{color:var(--mute);margin:0 auto 30px;max-width:40ch}.contact .btns{justify-content:center}
 footer{padding:26px 0 44px;text-align:center;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 
 /* ===== MOTION ===== */
@@ -163,9 +163,9 @@ section,.hero{scroll-margin-top:68px}
 .cbtn.wa{color:#fff;border-color:var(--wine);box-shadow:0 5px 0 #5b0a18,0 14px 22px rgba(143,20,40,.35)}
 .cbtn.wa:hover{opacity:1;transform:translateY(2px);box-shadow:0 3px 0 #5b0a18,0 8px 14px rgba(143,20,40,.3)}
 .cbtn.wa:active{transform:translateY(5px);box-shadow:0 0 0 #5b0a18}
-.mail{display:flex;gap:10px 22px;justify-content:center;align-items:baseline;flex-wrap:wrap;margin-top:34px}
-.mail a{font-size:clamp(16px,4.4vw,19px);text-decoration:none;overflow-wrap:anywhere}.mail a:hover{color:var(--wine)}
-.copy{background:none;border:0;border-bottom:1.5px solid var(--mute);color:var(--mute);font:500 15px Manrope,system-ui,sans-serif;padding:4px 0;cursor:pointer;transition:color .2s,border-color .2s}
+.mail{display:flex;gap:10px 22px;justify-content:center;align-items:baseline;flex-wrap:wrap;margin-top:28px}
+.mail a{font-size:clamp(13px,3.5vw,15px);color:var(--mute);text-decoration:none;overflow-wrap:anywhere}.mail a:hover{color:var(--wine)}
+.copy{background:none;border:0;border-bottom:1.5px solid var(--mute);color:var(--mute);font:500 13px Manrope,system-ui,sans-serif;padding:3px 0;cursor:pointer;transition:color .2s,border-color .2s}
 .copy:hover,.copy.ok{color:var(--wine);border-color:var(--wine)}
 footer .rights{margin-top:6px;font-size:13px;opacity:.85}
 /* ===== MODAL WHATSAPP ===== */
