@@ -60,7 +60,7 @@ if(!reduce){
   reg('section h2','fade');reg('.about>div:last-child>*','fade');
   reg('.svc>.n','fade');reg('.svc>div','fade');reg('.met-g>div','fade');
   reg('.contact p','fade');reg('.contact .cbtns','fade');reg('.contact .mail','fade');reg('#mq-fotos','fade');reg('#mq-videos','fade');
-  reg('.phone-wrap','fade');reg('.svc-img','clip');reg('.about-img','clip');
+  reg('.phone-wrap','fade');reg('.pg','fade');reg('.plan','fade');reg('.why-l li','fade');reg('.svc-img','clip');reg('.about-img','clip');
 }
 function clamp(x){return x<0?0:x>1?1:x;}
 function ease(t){return t*t*(3-2*t);}
