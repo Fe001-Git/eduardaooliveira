@@ -78,8 +78,8 @@ function scrub(){
   if(phoneWrap&&phone&&!reduce){var pr=phoneWrap.getBoundingClientRect(),pq=((pr.top+pr.height/2)-vh/2)/(vh/2+pr.height/2);pq=pq<-1?-1:pq>1?1:pq;
     phone.style.setProperty('--ry',(20+pq*11).toFixed(2)+'deg');phone.style.setProperty('--rx',(4-pq*5).toFixed(2)+'deg');}
   if(hero&&!reduce){var y=window.scrollY||0,h=clamp(y/(vh*.9));
-    hero.style.transform='translate3d(0,'+(h*60).toFixed(1)+'px,0)';
-    htxt.style.transform='translate3d(0,'+(h*-34).toFixed(1)+'px,0)';htxt.style.opacity=(1-h*.9).toFixed(3);}
+    hero.style.transform='translate3d(0,'+Math.round(h*60)+'px,0)';
+    htxt.style.transform='translate3d(0,'+Math.round(h*-34)+'px,0)';htxt.style.opacity=(1-h*.9).toFixed(3);}
 }
 var last=performance.now();
 function frame(now){var dt=Math.min((now-last)/1000,.05);last=now;

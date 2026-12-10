@@ -16,7 +16,7 @@ details nav a{display:block;padding:10px 20px;text-decoration:none}details nav a
 .hero{position:relative;display:flex;flex-direction:column;min-height:calc(100svh - 70px - env(safe-area-inset-top,0px))}
 .hero .ph{flex:1 1 auto;min-height:240px;overflow:hidden;position:relative}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block;filter:brightness(1.07) saturate(1.1) contrast(1.03);transform:scale(1.16);transform-origin:50% 0%}
-.hero .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(to bottom,transparent 0,color-mix(in srgb,var(--bg) 70%,transparent) 45%,var(--bg) 78%)}
+.hero .ph::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(var(--bg),var(--bg)) 0 100%/100% 2px no-repeat,linear-gradient(to bottom,transparent 0,color-mix(in srgb,var(--bg) 70%,transparent) 45%,var(--bg) 78%)}
 .hero .txt{position:relative;margin-top:-150px;padding-bottom:30px;flex:none}
 .kicker{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
 h1{font-size:clamp(38px,11.6vw,68px);font-weight:500;letter-spacing:.02em;text-transform:uppercase;line-height:1.06;text-shadow:0 0 22px color-mix(in srgb,var(--bg) 85%,transparent)}.c1{color:var(--wine)}.c2{color:var(--gold)}.hero .btns{gap:14px;margin-top:22px;padding-bottom:10px}.hero .btn{padding:13px 22px;font-size:14px;flex:0 0 auto}.hero .btn{box-shadow:0 5px 0 #5b0a18,0 14px 22px rgba(143,20,40,.35);transition:transform .15s,box-shadow .15s}
@@ -57,7 +57,7 @@ footer{padding:26px 0 44px;text-align:center;color:var(--mute);font-size:14px;bo
 .ln>span{display:block;transform:translateY(112%);animation:lineUp 1s cubic-bezier(.2,.75,.15,1) forwards}
 .ln:nth-child(1)>span{animation-delay:1.95s}.ln:nth-child(2)>span{animation-delay:2.1s}.ln:nth-child(3)>span{animation-delay:2.25s}
 @keyframes lineUp{to{transform:none}}
-.hero .ph{animation:phIn 1.3s cubic-bezier(.7,0,.2,1) 1.6s both}
+.hero .ph{animation:phIn 1.3s cubic-bezier(.7,0,.2,1) 1.6s backwards}
 @keyframes phIn{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
 .hero img{animation:imgIn 2.2s cubic-bezier(.2,.7,.2,1) 1.6s both}
 @keyframes imgIn{from{transform:scale(1.4)}to{transform:scale(1.16)}}
