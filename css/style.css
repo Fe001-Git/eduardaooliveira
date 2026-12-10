@@ -209,3 +209,4 @@ footer .rights{margin-top:6px;font-size:13px;opacity:.85}
 @keyframes tickPop{0%{transform:scale(0)}100%{transform:scale(1)}}
 .pick:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.intro{display:none}.menu,.menu nav a,.modal-card,.modal-bg{transition:none!important}}
+@media(max-width:859px){.hero .ph{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(to bottom,#000 calc(100% - 28px),transparent 100%)}}
